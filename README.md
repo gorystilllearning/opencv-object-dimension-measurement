@@ -14,6 +14,9 @@ Proyek UTS Machine Vision.
 Mengukur panjang dan lebar objek kotak secara real-time melalui webcam.
 Skala pengukuran menggunakan piksel per cm.
 
+Dokumentasi alur, parameter, rumus, dan setiap fungsi:
+[PENJELASAN.md](PENJELASAN.md).
+
 ## Perkiraan Jarak dan Piksel
 
 Tabel ini ilustrasi teoretis untuk resolusi 640×480 dan FOV horizontal sekitar
@@ -115,7 +118,7 @@ sebelumnya tetap digunakan.
 ## Susunan Kode
 
 Semua logic program tetap di `object_size.py`, dipisahkan menjadi fungsi:
-`parse_args()`, `is_rectangular()`, `detect_boxes()`, `box_sides()`,
+`positive_number()`, `parse_args()`, `is_rectangular()`, `detect_boxes()`, `box_sides()`,
 `calibrate_scale()`, `draw_frame()`, dan `main()`.
 Parameter deteksi dikumpulkan di bagian atas file. Dependensi cukup OpenCV
 dan NumPy; tidak ada salinan script/debug lama yang dikembalikan.
