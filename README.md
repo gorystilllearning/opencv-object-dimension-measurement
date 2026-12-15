@@ -49,10 +49,10 @@ py -3 -m venv .venv
 python -m pip install -r requirements.txt
 
 # Menjalankan kamera langsung
-python object_size.py
+python Object-Size.py
 
 # Kalibrasi langsung dengan benda berukuran diketahui (misal kartu 8.5 cm)
-python object_size.py --ref 8.5
+python Object-Size.py --ref 8.5
 ```
 
 ### Kontrol Keyboard Interaktif
