@@ -66,14 +66,14 @@ python Object-Size.py --ref 8.5
 
 ## Fitur Deteksi
 
-- **Kontur Tepi Luar Sahaja**: Menggunakan `RETR_EXTERNAL` dan morfologi penutup celah sehingga hanya tepi terluar benda yang dideteksi; gambar/tulisan di dalam benda diabaikan.
+- **Kontur Tepi Luar Saja**: Menggunakan `RETR_EXTERNAL` dan morfologi penutup celah sehingga hanya tepi terluar benda yang dideteksi; gambar/tulisan di dalam benda diabaikan.
 - **Validasi Sudut 90°**: Mengevaluasi kosinus keempat sudut poligon ($|\cos\theta| \le 0.35$) untuk memastikan hanya benda kotak nyata yang terdeteksi (tangan dan background acak tereliminasi).
 - **Style Ponytail (Kode Tunggal)**: Kode tunggal yang ringkas, bersih, tanpa komentar berlebih di dalam kode.
 
 ## Tes Unit
 
 ```powershell
-python -m unittest discover -v
+python -m unittest Test-Size.py -v
 ```
 
 Daftar anggota dan kredit lengkap: lihat [AUTHORS.md](AUTHORS.md).
